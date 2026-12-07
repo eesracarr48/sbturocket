@@ -54,7 +54,7 @@
   }
 
   /* ---------- Kaydırınca belirme ---------- */
-  const hedefler = [".misyon-ust > *", ".ayak", ".gosterim", ".bas-satir", "h2.bolum", ".kart", ".etk",
+  const hedefler = [".misyon-ust > *", ".ayak", ".gosterim", ".proje", ".galeri-bas", ".guvenlik > *", ".kurallar li", ".adim-liste li", ".bas-satir", "h2.bolum", ".kart", ".etk",
     ".yazi-kart", ".zaman li", ".drive", ".katil-band", ".sayi", ".sutun"];
   const ogeler = document.querySelectorAll(hedefler.join(","));
   if (!azHareket && "IntersectionObserver" in window) {
@@ -145,7 +145,7 @@
   }
 
   /* ---------- Kartlarda imleci izleyen parlama ---------- */
-  document.querySelectorAll(".kart, .yazi-kart, .ayak").forEach(k => {
+  document.querySelectorAll(".kart, .yazi-kart, .ayak, .proje").forEach(k => {
     k.addEventListener("pointermove", e => {
       const r = k.getBoundingClientRect();
       k.style.setProperty("--mx", (e.clientX - r.left) + "px");

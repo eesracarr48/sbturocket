@@ -296,3 +296,61 @@ header.ust.kucuk .marka img{width:38px;height:38px}
   .sekme-liste small{display:none}
   .pencere-ic{height:250px}
 }
+
+/* ---------- Projeler ---------- */
+.proje-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.proje{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:18px;background:var(--lacivert-3);border:1px solid var(--cizgi-2);color:var(--metin);text-decoration:none;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.proje:hover{transform:translateY(-6px);border-color:var(--turuncu);box-shadow:0 20px 40px rgba(0,0,0,.25);color:var(--metin)}
+.proje:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(255,122,47,.16),transparent 45%)}
+.proje:hover:before{opacity:1}
+.proje-ust{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.proje-tur{font-size:12px;color:var(--metin-3);letter-spacing:.06em;text-transform:uppercase}
+.durum{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px}
+.durum:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.acik-durum{color:#FFB37F;background:rgba(255,122,47,.14)}.acik-durum:before{animation:nabiz 1.6s ease-in-out infinite}
+.yayinda{color:#7EE2A8;background:rgba(46,204,113,.12)}
+.devam{color:#8FB4FF;background:rgba(80,130,255,.12)}
+@keyframes nabiz{0%,100%{box-shadow:0 0 0 0 rgba(255,122,47,.6)}50%{box-shadow:0 0 0 6px rgba(255,122,47,0)}}
+.proje h3{font-size:22px}
+.proje p{margin:0;color:var(--metin-2);font-size:15px;line-height:1.6}
+.ozellik{list-style:none;margin:4px 0 0;padding:12px 0 0;border-top:1px solid var(--cizgi-2);display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ozellik b{display:block;font-size:11px;color:var(--metin-3);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.ozellik span{font-size:14px;color:#fff}
+.proje-git{margin-top:auto;padding-top:6px;font-weight:600;color:var(--turuncu);transition:transform .25s}
+.proje:hover .proje-git{transform:translateX(4px)}
+
+/* ---------- İlham galerisi (kayan fotoğraf şeridi) ---------- */
+.galeri{padding:96px 0;background:linear-gradient(180deg,var(--lacivert) 0%,#10162A 100%);overflow:hidden}
+.galeri-bas{margin-bottom:40px}
+.galeri-bas p:last-child{margin:16px 0 0;max-width:560px;color:var(--metin-2)}
+.galeri-serit{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.galeri-ic{display:flex;gap:18px;width:max-content;animation:kay 60s linear infinite;padding:8px 0}
+.galeri-serit:hover .galeri-ic{animation-play-state:paused}
+.galeri figure{position:relative;margin:0;width:340px;height:240px;border-radius:16px;overflow:hidden;flex:0 0 auto;background:linear-gradient(135deg,#24365A,#4A2410);transition:transform .4s ease}
+.galeri figure:nth-child(even){transform:translateY(24px)}
+.galeri figure:hover{transform:translateY(-6px) scale(1.02)}
+.galeri img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.galeri figure:hover img{transform:scale(1.08)}
+.galeri figcaption,.foto-kap figcaption{position:absolute;left:10px;bottom:10px;font-size:11px;color:#fff;background:rgba(0,0,0,.5);padding:4px 8px;border-radius:999px;backdrop-filter:blur(4px)}
+.foto-yok img{display:none}
+
+/* ---------- Güvenlik ---------- */
+.guvenlik{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center}
+@media (max-width:900px){.guvenlik{grid-template-columns:1fr}}
+.foto-kap{position:relative;margin:0;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#33405F,#151C2F);min-height:360px;box-shadow:0 24px 60px rgba(18,26,46,.15)}
+.foto-kap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.guvenlik-giris{margin:16px 0 22px;color:var(--koyu-metin-2);font-size:17px;line-height:1.7}
+.kurallar{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.kurallar li{position:relative;padding:14px 16px 14px 48px;background:#fff;border:1px solid var(--acik-cizgi);border-radius:12px;color:var(--koyu-metin);font-size:15px}
+.kurallar li:before{content:"✓";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:#FFE9DC;color:var(--turuncu-koyu);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+
+/* ---------- Katılım adımları ---------- */
+.adimlar{margin-bottom:40px}
+.adim-liste{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:a}
+.adim-liste li{display:flex;gap:16px;padding:24px;border-radius:16px;background:var(--lacivert-3);border:1px solid var(--cizgi-2)}
+.adim-liste li>span{flex:0 0 40px;height:40px;border-radius:12px;background:var(--turuncu);color:#141414;font-family:var(--baslik);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+.adim-liste b{display:block;font-size:17px;margin-bottom:6px}
+.adim-liste p{margin:0;color:var(--metin-2);font-size:14px;line-height:1.6}
+
+/* ---------- Kaynakça satırı ---------- */
+.kaynakca{margin:0;padding:20px 0 0;color:#6F7A93;font-size:11.5px;line-height:1.6}
